@@ -28,7 +28,7 @@ College students and working adults who want to understand how their habits affe
 
 ## 2. Application Features
 
-- **Feature 1 – Habit input form:** Users enter bedtime, wake time, caffeine intake, alcohol intake, exercise frequency, and similar habits using sliders and dropdowns.
+- **Feature 1 – Habit input form:** Users enter bedtime, wake time, caffeine intake, alcohol intake, exercise frequency, using sliders and dropdowns.
 - **Feature 2 – Sleep quality prediction:** The trained model returns a predicted sleep quality category (Good / Fair / Poor) with a probability or score.
 - **Feature 3 – Factor explanation:** A chart shows which inputs contributed most to the prediction.
 - **Feature 4 –** Users change one or more habits and see the updated prediction, along with a ranked list of the changes with the largest predicted benefit.
@@ -58,7 +58,7 @@ Users interact with the application through a Streamlit page. They enter their h
 ### Problems & Challenges
 
 Challenge 1: Making the prediction explainable, not just accurate. 
-I plan to use scikit-learn’s feature importances at first, and try SHAP if time allows. Display the results as a simple bar chart in Streamlit so each prediction shows which habits mattered most. 
+ Display the results as a simple bar chart in Streamlit so each prediction shows which habits mattered most. 
 
 Challenge 2: Making the “what if” feature trustworthy.
 Changing one habit and re-running the model may suggest improvements that the data doesn’t truly support, since the dataset shows correlation, not cause. Plan: Limit what-if changes to realistic ranges, and show the results as “predicted change” with a short note that this is an estimate. Test a few scenarios by hand to confirm the results make sense.
