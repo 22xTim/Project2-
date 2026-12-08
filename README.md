@@ -69,6 +69,43 @@ Sleep Efficiency dataset (Kaggle) - https://www.kaggle.com/datasets/equilibriumm
 ### Link to APP
 Sleepwise - http://localhost:8503/, hosted locally
 
+### Instructions for Installing and Launching the Application Locally
+
+To run SleepWise locally, you first need to install Python and Visual Studio Code. After downloading or opening the SleepWise project folder in VS Code, open the terminal.
+
+First, create a virtual environment by entering:
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+Next, install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+Make sure the Kaggle dataset, `sleep_efficiency.csv`, is in the location expected by the training script. Then train the machine-learning model by running:
+
+```bash
+python train_model.py
+```
+
+Once the model has finished training, launch the application with:
+
+```bash
+streamlit run app.py
+```
+
+Streamlit will provide a local web address that you can open in your browser to use SleepWise.
+
+
 
 
   
