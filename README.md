@@ -67,7 +67,8 @@ Changing one habit and re-running the model may suggest improvements that the da
 Sleep Efficiency dataset (Kaggle) - https://www.kaggle.com/datasets/equilibriumm/sleep-efficiency/code
 
 ### Link to APP
-Sleepwise - http://localhost:8503/
+Sleepwise - http://localhost:8503/, hosted locally
+
 
 
   
